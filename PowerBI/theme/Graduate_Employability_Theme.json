@@ -1,0 +1,7 @@
+{
+  "name": "Graduate Employability",
+  "dataColors": ["#1F3A5F", "#2E86AB", "#8FA3B8", "#F2A541", "#5B6B7C", "#C5D0DE", "#7A9CC6", "#B5651D"],
+  "background": "#FFFFFF",
+  "foreground": "#222222",
+  "tableAccent": "#1F3A5F"
+}
